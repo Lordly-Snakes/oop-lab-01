@@ -57,7 +57,7 @@ class Hero{
 }
 
 class Program{
-    public static void main() {
+    static void main() {
         Point p1 = new Point(0,0);
         Point p2 = new Point(1,1);
         Hero alladin = new Hero(new MoveFly());
@@ -69,7 +69,7 @@ class Program{
 
         alladin.setMoveStrategy(new MoveOnHorse());
         alladin.move(p1,p2);
-        // TO DO написать меню выбора
+
     }
 }
 
